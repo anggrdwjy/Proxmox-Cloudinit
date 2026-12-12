@@ -555,3 +555,21 @@ These are inconsistencies in the current scripts — fix them once, then the flo
    - Current: `--cipassword 'baseball123'` in `build-ubuntu2604.sh`.
    - Fix: prompt for it, read from env var, or use SSH keys only.
 
+
+## Support
+
+- [:octocat: Follow me on GitHub](https://github.com/anggrdwjy)
+- [🔔 Subscribe me on Youtube](https://www.youtube.com/@anggarda.wijaya)
+
+## Bug Report
+
+Please open an issue on GitHub with as much information as possible if you found a bug.
+
+- All the logs and message outputted
+- etc
+
+## License
+
+This project is licensed under the **MIT License** — it is free to use, modify, and distribute, including for commercial purposes, as long as you include the copyright notice and this license.
+
+See the full file at [`LICENSE`](LICENSE).
