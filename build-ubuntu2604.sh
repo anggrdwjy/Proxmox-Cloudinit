@@ -29,7 +29,7 @@ qm set $VMID --ciuser ubuntu
 qm set $VMID --cipassword 'baseball123'
 qm set $VMID --nameserver 1.1.1.1
 qm set $VMID --searchdomain 1.1.1.1
-#qm template $VMID
+qm template $VMID
 
 echo ""
 echo "Your Template VMID $VMID"
