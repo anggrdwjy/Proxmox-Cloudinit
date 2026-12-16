@@ -16,7 +16,7 @@ qm create $VMID --name cloudinit-ubuntu2604 --memory 8192 --cores 4 \
   --net0 virtio,bridge=vmbr0,firewall=1,tag=13 \
   --scsihw virtio-scsi-pci
 
-qm set $VMID --scsi0 local:0,import-from=/tmp/ubuntu-26.04-server-cloudimg-amd64.img
+qm set $VMID --scsi0 local:0,import-from=/var/lib/vz/template/iso/ubuntu-26.04-server-cloudimg-amd64.img
 qm set $VMID --ide2 local:cloudinit
 qm set $VMID --boot order=scsi0
 qm set $VMID --agent enabled=1
