@@ -12,7 +12,7 @@ if qm status $VMID >/dev/null 2>&1; then
   exit 1
 fi
 
-qm create $VMID --name cloudinit-ubuntu2604 --memory 8192 --cores 4 \
+qm create $VMID --name cloudinit-ubuntu2604 --memory 8192 --cores 4 --cpu host \
   --net0 virtio,bridge=vmbr0,firewall=1,tag=13 \
   --scsihw virtio-scsi-pci
 
